@@ -1,0 +1,22 @@
+name: cooper-email
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - email
+    - productivity
+    - ai-agents
+    - remote
+about:
+  title: Cooper Email
+  description: Email inboxes for AI agents. Create inboxes, send, receive, search, and wait for mail and verification codes, with owner-approved drafts, custom domains, and webhooks.
+  icon: https://raw.githubusercontent.com/cooper-email/cooper-email/main/assets/logo.png
+remote:
+  transport_type: streamable-http
+  url: https://cooperemail.com/mcp
+oauth:
+  - provider: cooper-email
+    secret: cooper-email.personal_access_token
+    env: COOPER_EMAIL_PERSONAL_ACCESS_TOKEN
